@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: types-Flask-Cors
-  version: "6.0.0.20260508"
+  version: "6.0.0.20260518"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/types_flask_cors-${{ version }}.tar.gz
-  sha256: 2d70dc8f8e42e5018ae1d9b26e031809af032d74b780ce7840da0a730c1433f0
+  sha256: 3cdd77a038600ab5a76b9e535865928887601423dd232de1a7583b48a53d30f6
 
 build:
   number: 0
